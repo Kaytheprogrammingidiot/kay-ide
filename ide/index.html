@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Multi-Language IDE</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      background: #1e1e2e;
+      color: white;
+      font-family: sans-serif;
+    }
+    #toolbar {
+      padding: 10px;
+      background: #263238;
+    }
+    #toolbar button {
+      margin-left: 10px;
+      padding: 6px 12px;
+      font-size: 14px;
+      background: #37474F;
+      border: none;
+      border-radius: 0px;
+      cursor: pointer;
+      color: white;
+    }
+    #container {
+      height: calc(100% - 50px);
+    }
+    select {
+      background: #37474F;
+      color: white;
+      border: none;
+      padding: 6px 12px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <div id="toolbar">
+  Language:
+  <select id="language-select">
+    <option value="planetlang">PlanetLang</option>
+    <option value="rx5">RX5</option>
+    <option value="dbe">DBE</option>
+  </select>
+  <button id="open-btn">Open</button>
+  <button id="save-btn">Save</button>
+</div>
+  <div id="container">Loading...</div>
+  <script src="https://cdn.jsdelivr.net/npm/monaco-editor@0.45.0/min/vs/loader.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
